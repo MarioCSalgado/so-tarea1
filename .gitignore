@@ -1,0 +1,5 @@
+# Ejecutables compilados
+shell
+Shell*
+*.o
+*.out
